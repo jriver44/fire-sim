@@ -1,0 +1,52 @@
+node 0 0
+node 0 4
+node 3 3
+node 4 0
+node 3 -3
+node 0 -4
+node -3 -3
+node -4 0
+node -3 3
+node 0 8
+node 6 6
+node 8 0
+node 6 -6
+node 0 -8
+node -6 -6
+node -8 0
+node -6 6
+edge 0 0 0 4
+edge 0 0 3 3
+edge 0 0 4 0
+edge 0 0 3 -3
+edge 0 0 0 -4
+edge 0 0 -3 -3
+edge 0 0 -4 0
+edge 0 0 -3 3
+edge 0 4 3 3
+edge 3 3 4 0
+edge 4 0 3 -3
+edge 3 -3 0 -4
+edge 0 -4 -3 -3
+edge -3 -3 -4 0
+edge -4 0 -3 3
+edge -3 3 0 4
+edge 0 8 6 6
+edge 6 6 8 0
+edge 8 0 6 -6
+edge 6 -6 0 -8
+edge 0 -8 -6 -6
+edge -6 -6 -8 0
+edge -8 0 -6 6
+edge -6 6 0 8
+edge 0 4 0 8
+edge 3 3 6 6
+edge 4 0 8 0
+edge 3 -3 6 -6
+edge 0 -4 0 -8
+edge -3 -3 -6 -6
+edge -4 0 -8 0
+edge -3 3 -6 6
+station 0 -8
+fire 0 0
+

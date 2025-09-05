@@ -1,0 +1,30 @@
+node 0 0
+node 1 1
+node 2 2
+node 3 3
+node 4 4
+node 5 5
+node 6 6
+node 7 7
+node 8 8
+node 9 9
+node 10 10
+node 11 11
+edge 0 0 1 1
+edge 0 0 2 2
+edge 0 0 3 3
+edge 1 1 4 4
+edge 1 1 5 5
+edge 2 2 6 6
+edge 3 3 6 6
+edge 3 3 7 7
+edge 4 4 9 9
+edge 5 5 9 9
+edge 6 6 7 7
+edge 7 7 11 11
+edge 8 8 10 10
+edge 8 8 11 11
+edge 9 9 10 10
+edge 10 10 11 11
+station 0 0
+fire 11 11

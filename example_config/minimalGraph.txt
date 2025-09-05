@@ -1,0 +1,3 @@
+node 0 0
+station 0 0
+fire 0 0
